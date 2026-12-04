@@ -55,8 +55,8 @@ build CMakeFiles/homework.dir/main.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
 
-build CMakeFiles/homework.dir/code.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/cmake-build-debug/code.cpp || cmake_object_order_depends_target_homework
-  DEP_FILE = CMakeFiles\homework.dir\code.cpp.obj.d
+build CMakeFiles/homework.dir/pri.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/pri.cpp || cmake_object_order_depends_target_homework
+  DEP_FILE = CMakeFiles\homework.dir\pri.cpp.obj.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
@@ -69,7 +69,7 @@ build CMakeFiles/homework.dir/code.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
 #############################################
 # Link the executable homework.exe
 
-build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/code.cpp.obj
+build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/pri.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\homework.dir
