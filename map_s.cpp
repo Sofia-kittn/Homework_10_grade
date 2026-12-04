@@ -36,6 +36,7 @@ void SimMap<k, v>::insert(k key, v val) {
     if(size == 0){
         head = new Node<k, v>(key, val);
         size++;
+        return;
     }
     if(find(key)) throw "error insert key already exists";
 
