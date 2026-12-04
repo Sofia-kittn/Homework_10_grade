@@ -4,5 +4,6 @@ project(homework)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(homework main.cpp
-        pri.cpp
+        map_s.h
+        map_s.cpp
 )

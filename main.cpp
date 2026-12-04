@@ -1,6 +1,6 @@
 #include <iostream>
 #include <algorithm>
-#include "pri.h"
+#include "map_s.h"
 
 using namespace std;
 
