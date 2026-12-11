@@ -1,4 +1,7 @@
 #pragma once
+#include <vector>
+
+using namespace std;
 
 struct Node{
     int value;
@@ -28,10 +31,6 @@ public:
     void push_back(int val);
     //добавление элемента в начало
     void push_front(int val);
-    //добавление элемента перед каким-то индексом
-    void add_before(int i, int val);
-    //добавление элемента после какого-то индексом
-    void add_after(int i, int val);
 
     //замена значения элемента
     bool change(int i, int val);
@@ -56,6 +55,6 @@ public:
     //очищает сипсок и осводождает память(по вызову)
     void clear();
 
-    //выводит все элемента списка
-    void print_elems();
+    //вектор элементов листа для тестов
+    vector<int> elems();
 };

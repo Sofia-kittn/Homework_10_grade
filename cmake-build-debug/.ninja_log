@@ -1,3 +1,6 @@
 # ninja log v6
 23	1843	8157418212185435	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
 1849	2245	8157418230442283	homework.exe	aa2a41a8f9e0d08b
+3	982	8187226444446750	CMakeFiles/test_runner.dir/code.cpp.obj	830beb240cd1b660
+14	4613	8187226444556851	CMakeFiles/test_runner.dir/list_test.cpp.obj	78a2f75bc8481b29
+4615	5579	8187226490566189	test_runner.exe	3838e0a634b3188e

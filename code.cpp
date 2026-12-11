@@ -44,60 +44,6 @@ void List::push_front(int val){
     size++;
 }
 
-void List::add_before(int i, int val){
-    if(i >= size || i < 0){
-        throw "error add_before";
-    }
-    if(i == 0){
-        push_front(val);
-        return;
-    }
-
-    Node* elem = new Node(val);
-    Node* cur = head;
-    int ind = 0;
-
-    while(cur){
-        if(ind == i){
-            elem->prev = cur->prev;
-            elem->next = cur;
-            cur->prev->next = elem;
-            cur->prev = elem;
-            size++;
-            return;
-        }
-        ind++;
-        cur = cur->next;
-    }
-}
-
-void List::add_after(int i, int val){
-    if(i >= size || i < 0){
-        throw "error add_after";
-    }
-    if(i == size - 1){
-        push_back(val);
-        return;
-    }
-
-    Node* elem = new Node(val);
-    Node* cur = head;
-    int ind = 0;
-
-    while(cur){
-        if(ind == i){
-            elem->next = cur->next;
-            elem->prev = cur;
-            cur->next->prev = elem;
-            cur->next = elem;
-            size++;
-            return;
-        }
-        ind++;
-        cur = cur->next;
-    }
-}
-
 bool List::change(int i, int val){
     if(i >= size || i < 0){
         throw "error change";
@@ -252,11 +198,12 @@ void List::clear(){
     }
 }
 
-void List::print_elems(){
+vector<int> List::elems() {
+    vector<int> res;
     Node* elem = head;
     while(elem){
-        cout << elem->value << '\n';
+        res.push_back(elem->value);
         elem = elem->next;
     }
-    cout << '\n';;
+    return res;
 }
