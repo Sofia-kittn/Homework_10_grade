@@ -1,3 +1,6 @@
 # ninja log v6
 23	1843	8157418212185435	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
 1849	2245	8157418230442283	homework.exe	aa2a41a8f9e0d08b
+14	587	8187241039336745	CMakeFiles/test_stack.dir/stack.cpp.obj	47bde142a6ce3f24
+3	3756	8187241039246661	CMakeFiles/test_stack.dir/stack_test.cpp.obj	6d37882ce3c21bea
+3758	4527	8187241076773778	test_stack.exe	1ec5183d3b6fa4df

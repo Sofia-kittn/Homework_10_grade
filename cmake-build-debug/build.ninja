@@ -79,6 +79,45 @@ build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.di
   TARGET_IMPLIB = libhomework.dll.a
   TARGET_PDB = homework.exe.dbg
 
+# =============================================================================
+# Object build statements for EXECUTABLE target test_stack
+
+
+#############################################
+# Order-only phony target for test_stack
+
+build cmake_object_order_depends_target_test_stack: phony || .
+
+build CMakeFiles/test_stack.dir/stack_test.cpp.obj: CXX_COMPILER__test_stack_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/stack_test.cpp || cmake_object_order_depends_target_test_stack
+  DEP_FILE = CMakeFiles\test_stack.dir\stack_test.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_stack.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_stack.dir
+
+build CMakeFiles/test_stack.dir/stack.cpp.obj: CXX_COMPILER__test_stack_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/stack.cpp || cmake_object_order_depends_target_test_stack
+  DEP_FILE = CMakeFiles\test_stack.dir\stack.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_stack.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_stack.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_stack
+
+
+#############################################
+# Link the executable test_stack.exe
+
+build test_stack.exe: CXX_EXECUTABLE_LINKER__test_stack_Debug CMakeFiles/test_stack.dir/stack_test.cpp.obj CMakeFiles/test_stack.dir/stack.cpp.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_stack.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_stack.exe
+  TARGET_IMPLIB = libtest_stack.dll.a
+  TARGET_PDB = test_stack.exe.dbg
+
 
 #############################################
 # Utility command for edit_cache
@@ -107,6 +146,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build homework: phony homework.exe
 
+build test_stack: phony test_stack.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -115,7 +156,7 @@ build homework: phony homework.exe
 #############################################
 # Folder: C:/Users/sofia/CLionProjects/homework/cmake-build-debug
 
-build all: phony homework.exe
+build all: phony homework.exe test_stack.exe
 
 # =============================================================================
 # Built-in targets
