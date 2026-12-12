@@ -55,8 +55,8 @@ build CMakeFiles/homework.dir/main.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
 
-build CMakeFiles/homework.dir/code.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/cmake-build-debug/code.cpp || cmake_object_order_depends_target_homework
-  DEP_FILE = CMakeFiles\homework.dir\code.cpp.obj.d
+build CMakeFiles/homework.dir/segment_tree.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/segment_tree.cpp || cmake_object_order_depends_target_homework
+  DEP_FILE = CMakeFiles\homework.dir\segment_tree.cpp.obj.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
@@ -69,7 +69,7 @@ build CMakeFiles/homework.dir/code.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
 #############################################
 # Link the executable homework.exe
 
-build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/code.cpp.obj
+build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/segment_tree.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\homework.dir
@@ -78,6 +78,45 @@ build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.di
   TARGET_FILE = homework.exe
   TARGET_IMPLIB = libhomework.dll.a
   TARGET_PDB = homework.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_st
+
+
+#############################################
+# Order-only phony target for test_st
+
+build cmake_object_order_depends_target_test_st: phony || .
+
+build CMakeFiles/test_st.dir/segment_tree.cpp.obj: CXX_COMPILER__test_st_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/segment_tree.cpp || cmake_object_order_depends_target_test_st
+  DEP_FILE = CMakeFiles\test_st.dir\segment_tree.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_st.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_st.dir
+
+build CMakeFiles/test_st.dir/st_tests.cpp.obj: CXX_COMPILER__test_st_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/st_tests.cpp || cmake_object_order_depends_target_test_st
+  DEP_FILE = CMakeFiles\test_st.dir\st_tests.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_st.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_st.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_st
+
+
+#############################################
+# Link the executable test_st.exe
+
+build test_st.exe: CXX_EXECUTABLE_LINKER__test_st_Debug CMakeFiles/test_st.dir/segment_tree.cpp.obj CMakeFiles/test_st.dir/st_tests.cpp.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_st.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_st.exe
+  TARGET_IMPLIB = libtest_st.dll.a
+  TARGET_PDB = test_st.exe.dbg
 
 
 #############################################
@@ -107,6 +146,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build homework: phony homework.exe
 
+build test_st: phony test_st.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -115,7 +156,7 @@ build homework: phony homework.exe
 #############################################
 # Folder: C:/Users/sofia/CLionProjects/homework/cmake-build-debug
 
-build all: phony homework.exe
+build all: phony homework.exe test_st.exe
 
 # =============================================================================
 # Built-in targets
