@@ -92,23 +92,6 @@ void BinarySearchTree::erase(int val){
     size--;
 }
 
-void BinarySearchTree::print(){
-    deque<Node*> st;
-    Node* cur = head;
-
-    while(cur != nullptr || !st.empty()){
-        while(cur != nullptr){
-            st.push_back(cur);
-            cur = cur->left;
-        }
-        cur = st.back();
-        st.pop_back();
-
-        cout << cur->val << ' ';
-        cur = cur->right;
-    }
-}
-
 bool BinarySearchTree::empty(){
     if(head == nullptr) return true;
     return false;
