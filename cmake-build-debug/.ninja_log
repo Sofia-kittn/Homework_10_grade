@@ -1,0 +1,9 @@
+# ninja log v6
+23	1843	8157418212185435	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
+1849	2245	8157418230442283	homework.exe	aa2a41a8f9e0d08b
+5	1406	8187994843653806	CMakeFiles/test_bst.dir/BST.cpp.obj	4771e9319505f004
+24	1558	8187994843843993	CMakeFiles/test_bst.dir/bst_tests.cpp.obj	2d152a7c307bf939
+10	8780	8187998118626824	CMakeFiles/test_bst.dir/bst_tests.cpp.obj	2d152a7c307bf939
+8785	10413	8187998206378227	test_bst.exe	3582aaea25c1fa8a
+15	8515	8187998917742973	CMakeFiles/test_bst.dir/bst_tests.cpp.obj	2d152a7c307bf939
+8516	10206	8187999002752972	test_bst.exe	3582aaea25c1fa8a
