@@ -1,0 +1,6 @@
+# ninja log v6
+23	1843	8157418212185435	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
+1849	2245	8157418230442283	homework.exe	aa2a41a8f9e0d08b
+5	1516	8188070489958643	CMakeFiles/test_st.dir/segment_tree.cpp.obj	acb3aa26d522b743
+21	8721	8188070490118660	CMakeFiles/test_st.dir/st_tests.cpp.obj	f119ae5a9106a703
+8725	10679	8188070577158750	test_st.exe	534e94cc1eb0601f
