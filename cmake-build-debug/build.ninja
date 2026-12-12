@@ -61,12 +61,6 @@ build CMakeFiles/homework.dir/heap.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
 
-build CMakeFiles/homework.dir/rocks.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/rocks.cpp || cmake_object_order_depends_target_homework
-  DEP_FILE = CMakeFiles\homework.dir\rocks.cpp.obj.d
-  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
-  OBJECT_DIR = CMakeFiles\homework.dir
-  OBJECT_FILE_DIR = CMakeFiles\homework.dir
-
 
 # =============================================================================
 # Link build statements for EXECUTABLE target homework
@@ -75,7 +69,7 @@ build CMakeFiles/homework.dir/rocks.cpp.obj: CXX_COMPILER__homework_unscanned_De
 #############################################
 # Link the executable homework.exe
 
-build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/heap.cpp.obj CMakeFiles/homework.dir/rocks.cpp.obj
+build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/heap.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\homework.dir
@@ -84,6 +78,45 @@ build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.di
   TARGET_FILE = homework.exe
   TARGET_IMPLIB = libhomework.dll.a
   TARGET_PDB = homework.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_bst
+
+
+#############################################
+# Order-only phony target for test_bst
+
+build cmake_object_order_depends_target_test_bst: phony || .
+
+build CMakeFiles/test_bst.dir/heap.cpp.obj: CXX_COMPILER__test_bst_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/heap.cpp || cmake_object_order_depends_target_test_bst
+  DEP_FILE = CMakeFiles\test_bst.dir\heap.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_bst.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_bst.dir
+
+build CMakeFiles/test_bst.dir/heap_tests.cpp.obj: CXX_COMPILER__test_bst_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/heap_tests.cpp || cmake_object_order_depends_target_test_bst
+  DEP_FILE = CMakeFiles\test_bst.dir\heap_tests.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_bst.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_bst.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_bst
+
+
+#############################################
+# Link the executable test_bst.exe
+
+build test_bst.exe: CXX_EXECUTABLE_LINKER__test_bst_Debug CMakeFiles/test_bst.dir/heap.cpp.obj CMakeFiles/test_bst.dir/heap_tests.cpp.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_bst.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_bst.exe
+  TARGET_IMPLIB = libtest_bst.dll.a
+  TARGET_PDB = test_bst.exe.dbg
 
 
 #############################################
@@ -113,6 +146,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build homework: phony homework.exe
 
+build test_bst: phony test_bst.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -121,7 +156,7 @@ build homework: phony homework.exe
 #############################################
 # Folder: C:/Users/sofia/CLionProjects/homework/cmake-build-debug
 
-build all: phony homework.exe
+build all: phony homework.exe test_bst.exe
 
 # =============================================================================
 # Built-in targets

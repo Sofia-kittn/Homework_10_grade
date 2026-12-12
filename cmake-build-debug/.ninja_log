@@ -1,3 +1,6 @@
 # ninja log v6
 23	1843	8157418212185435	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
 1849	2245	8157418230442283	homework.exe	aa2a41a8f9e0d08b
+5	1583	8188011439537567	CMakeFiles/test_bst.dir/heap.cpp.obj	4b04d6d3ddff6b45
+22	7795	8188011439707960	CMakeFiles/test_bst.dir/heap_tests.cpp.obj	6988832ef9970d03
+7799	9461	8188011517478920	test_bst.exe	40c834c33445beca
