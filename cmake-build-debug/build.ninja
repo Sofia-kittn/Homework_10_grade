@@ -55,6 +55,12 @@ build CMakeFiles/homework.dir/main.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
   OBJECT_DIR = CMakeFiles\homework.dir
   OBJECT_FILE_DIR = CMakeFiles\homework.dir
 
+build CMakeFiles/homework.dir/trie.cpp.obj: CXX_COMPILER__homework_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/trie.cpp || cmake_object_order_depends_target_homework
+  DEP_FILE = CMakeFiles\homework.dir\trie.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\homework.dir
+  OBJECT_FILE_DIR = CMakeFiles\homework.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target homework
@@ -63,7 +69,7 @@ build CMakeFiles/homework.dir/main.cpp.obj: CXX_COMPILER__homework_unscanned_Deb
 #############################################
 # Link the executable homework.exe
 
-build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj
+build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.dir/main.cpp.obj CMakeFiles/homework.dir/trie.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\homework.dir
@@ -72,6 +78,45 @@ build homework.exe: CXX_EXECUTABLE_LINKER__homework_Debug CMakeFiles/homework.di
   TARGET_FILE = homework.exe
   TARGET_IMPLIB = libhomework.dll.a
   TARGET_PDB = homework.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target test_trie
+
+
+#############################################
+# Order-only phony target for test_trie
+
+build cmake_object_order_depends_target_test_trie: phony || .
+
+build CMakeFiles/test_trie.dir/trie.cpp.obj: CXX_COMPILER__test_trie_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/trie.cpp || cmake_object_order_depends_target_test_trie
+  DEP_FILE = CMakeFiles\test_trie.dir\trie.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_trie.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_trie.dir
+
+build CMakeFiles/test_trie.dir/trie_test.cpp.obj: CXX_COMPILER__test_trie_unscanned_Debug C$:/Users/sofia/CLionProjects/homework/trie_test.cpp || cmake_object_order_depends_target_test_trie
+  DEP_FILE = CMakeFiles\test_trie.dir\trie_test.cpp.obj.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\test_trie.dir
+  OBJECT_FILE_DIR = CMakeFiles\test_trie.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_trie
+
+
+#############################################
+# Link the executable test_trie.exe
+
+build test_trie.exe: CXX_EXECUTABLE_LINKER__test_trie_Debug CMakeFiles/test_trie.dir/trie.cpp.obj CMakeFiles/test_trie.dir/trie_test.cpp.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\test_trie.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = test_trie.exe
+  TARGET_IMPLIB = libtest_trie.dll.a
+  TARGET_PDB = test_trie.exe.dbg
 
 
 #############################################
@@ -101,6 +146,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build homework: phony homework.exe
 
+build test_trie: phony test_trie.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -109,7 +156,7 @@ build homework: phony homework.exe
 #############################################
 # Folder: C:/Users/sofia/CLionProjects/homework/cmake-build-debug
 
-build all: phony homework.exe
+build all: phony homework.exe test_trie.exe
 
 # =============================================================================
 # Built-in targets
