@@ -44,6 +44,7 @@ void SimMap<k, v>::insert(k key, v val) {
     new_n->next = head;
     head->prev = new_n;
     head = new_n;
+    size++;
 }
 
 template<typename k, typename v>
@@ -60,9 +61,11 @@ void SimMap<k, v>::del(k key) {
 
     if(!cur) throw "error del no such key";
     else{
+        if(cur == head) head = head->next;
         if(cur->next) cur->next->prev = cur->prev;
         if(cur->prev) cur->prev->next = cur->next;
         delete cur;
+        size--;
     }
 }
 
