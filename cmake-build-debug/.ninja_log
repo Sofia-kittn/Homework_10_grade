@@ -1,0 +1,8 @@
+# ninja log v6
+12	1897	8188792550378674	CMakeFiles/homework.dir/main.cpp.obj	a7da5c8f548ac4cc
+2199	2571	8188792572252945	homework.exe	7e69fce1216dbf3b
+9	498	8188796781091619	build.ninja	c15b97267db11dff
+30	2199	8188792550558840	CMakeFiles/homework.dir/trie.cpp.obj	5412dad477537d2f
+6	1850	8188797416545017	CMakeFiles/test_trie.dir/trie.cpp.obj	2c865ce59680e5a
+25	8373	8188797416735179	CMakeFiles/test_trie.dir/trie_test.cpp.obj	c693c8b671bcb64d
+8376	10222	8188797500252250	test_trie.exe	d2e505b253ee14a3
