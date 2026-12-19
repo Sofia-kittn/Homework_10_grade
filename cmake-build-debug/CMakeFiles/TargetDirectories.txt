@@ -1,3 +1,4 @@
 C:/Users/sofia/CLionProjects/homework/cmake-build-debug/CMakeFiles/homework.dir
+C:/Users/sofia/CLionProjects/homework/cmake-build-debug/CMakeFiles/test_task.dir
 C:/Users/sofia/CLionProjects/homework/cmake-build-debug/CMakeFiles/edit_cache.dir
 C:/Users/sofia/CLionProjects/homework/cmake-build-debug/CMakeFiles/rebuild_cache.dir
